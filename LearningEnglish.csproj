@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FBFF9D69-434C-456E-8F4D-5305A4BCB4BD}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LearningEnglish</RootNamespace>
+    <AssemblyName>LearningEnglish</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainForm.Designer.cs">
+      <DependentUpon>frmMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\FontHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Memorizing\Controls\usCharBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Memorizing\Controls\usCharBox.Designer.cs">
+      <DependentUpon>usCharBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Memorizing\Controls\usWordBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Memorizing\Controls\usWordBox.Designer.cs">
+      <DependentUpon>usWordBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Memorizing\frmCheckMemorization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Memorizing\frmCheckMemorization.Designer.cs">
+      <DependentUpon>frmCheckMemorization.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Memorizing\frmWritingMemorization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Memorizing\frmWritingMemorization.Designer.cs">
+      <DependentUpon>frmWritingMemorization.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Quizs\frmQuizSelectionWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Quizs\frmQuizSelectionWindow.Designer.cs">
+      <DependentUpon>frmQuizSelectionWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Users\frmLoginWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Users\frmLoginWindow.Designer.cs">
+      <DependentUpon>frmLoginWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\frmHome.Designer.cs">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\frmAddMeaning.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\frmAddMeaning.Designer.cs">
+      <DependentUpon>frmAddMeaning.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\frmListMeaning.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\frmListMeaning.Designer.cs">
+      <DependentUpon>frmListMeaning.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\ucMeaningEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\ucMeaningEntry.Designer.cs">
+      <DependentUpon>ucMeaningEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Users\frmAddUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Users\frmAddUser.Designer.cs">
+      <DependentUpon>frmAddUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Users\frmListUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Users\frmListUser.Designer.cs">
+      <DependentUpon>frmListUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\frmAddWords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\frmAddWords.Designer.cs">
+      <DependentUpon>frmAddWords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\frmListWord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\frmListWord.Designer.cs">
+      <DependentUpon>frmListWord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordAndMeaningEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordAndMeaningEntry.Designer.cs">
+      <DependentUpon>ucWordAndMeaningEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordEntry.Designer.cs">
+      <DependentUpon>ucWordEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordSearchEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Windows\Words\ucWordSearchEntry.Designer.cs">
+      <DependentUpon>ucWordSearchEntry.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMainForm.resx">
+      <DependentUpon>frmMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Memorizing\Controls\usCharBox.resx">
+      <DependentUpon>usCharBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Memorizing\Controls\usWordBox.resx">
+      <DependentUpon>usWordBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Memorizing\frmCheckMemorization.resx">
+      <DependentUpon>frmCheckMemorization.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Memorizing\frmWritingMemorization.resx">
+      <DependentUpon>frmWritingMemorization.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Quizs\frmQuizSelectionWindow.resx">
+      <DependentUpon>frmQuizSelectionWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Users\frmLoginWindow.resx">
+      <DependentUpon>frmLoginWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\frmHome.resx">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\frmAddMeaning.resx">
+      <DependentUpon>frmAddMeaning.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\frmListMeaning.resx">
+      <DependentUpon>frmListMeaning.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Users\frmAddUser.resx">
+      <DependentUpon>frmAddUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Users\frmListUser.resx">
+      <DependentUpon>frmListUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\frmAddWords.resx">
+      <DependentUpon>frmAddWords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\frmListWord.resx">
+      <DependentUpon>frmListWord.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\ucMeaningEntry.resx">
+      <DependentUpon>ucMeaningEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\ucWordAndMeaningEntry.resx">
+      <DependentUpon>ucWordAndMeaningEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\ucWordEntry.resx">
+      <DependentUpon>ucWordEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Words\ucWordSearchEntry.resx">
+      <DependentUpon>ucWordSearchEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Classes\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Business\Business.csproj">
+      <Project>{5375d394-7b65-4e87-9223-64ccec25287b}</Project>
+      <Name>Business</Name>
+    </ProjectReference>
+    <ProjectReference Include="ClassLibrary1\Domain.csproj">
+      <Project>{e46324e3-8ee0-46b3-8d8e-51f55026b1ef}</Project>
+      <Name>Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="DataAccess\DataAccess.csproj">
+      <Project>{50DA3D30-B4B1-44A2-A505-3B7283590A65}</Project>
+      <Name>DataAccess</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Fonts\Andika-Regular.ttf" />
+    <None Include="Resources\languagecurricula.png" />
+    <None Include="Resources\hashtag64.png" />
+    <None Include="Resources\user64.png" />
+    <None Include="Resources\icons8_brainstorm_skill.ico" />
+    <None Include="Resources\brainstorm_skill_64px.png" />
+    <None Include="Resources\2-Hot-Home-icon.png" />
+    <None Include="Resources\Home - 4.png" />
+    <None Include="Resources\brainstorm_skill64px.png" />
+    <None Include="Resources\icons8_home32_32.png" />
+    <None Include="Resources\home_32px.png" />
+    <Content Include="x64\SQLite.Interop.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
